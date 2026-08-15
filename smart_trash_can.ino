@@ -51,7 +51,7 @@ void processCommand(String command)
     Serial.println("close          - Manually close lid");
     Serial.println("auto           - automatic lid control");
     Serial.println("version        - print version");
-    Serial.println("set            - changes settings, takes 2 arguments(setting name and new value)"); // не доделано
+    Serial.println("set            - changes settings, takes 2 arguments(setting name and new value)");
     Serial.println("==========================");
   }
   else if (command == "settings")
