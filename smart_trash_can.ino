@@ -143,7 +143,7 @@ void processCommand(String command)
 
       if(settingName == "ACTIVATION_HEIGHT")
       {
-        settings.ACTIVATION_HEIGHT = newValueInt;\
+        settings.ACTIVATION_HEIGHT = newValueInt;
         success = true;
         EEPROM.put(0, settings); // обновить настройки
       }
@@ -197,7 +197,7 @@ void processCommand(String command)
   {
     // сброс до заводских, но потребуется перезагрузка. именно 255 потому что это значение по умолчанию
     EEPROM.write(INIT_ADDR, 255);
-    Serial.println("\The next time you reboot, the settings will be reset to default");
+    Serial.println("\nThe next time you reboot, the settings will be reset to default");
   }
   else
   {
@@ -261,7 +261,7 @@ void loop() {
     Serial.print(sensorDistance);
     Serial.print("\t");
     Serial.print("mode: ");
-    if(state == 5 or state == 6)
+    if(state == 5 || state == 6)
     {
       Serial.println("manual");
     }
